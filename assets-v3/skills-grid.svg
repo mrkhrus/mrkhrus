@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="360" viewBox="0 0 1200 360">
+<rect width="1200" height="360" rx="16" fill="#020810"/>
+<rect x="40" y="30" width="360" height="150" rx="14" fill="#0B3556" opacity="0.5"/>
+<rect x="40" y="30" width="360" height="150" rx="14" fill="none" stroke="#00AFFF" stroke-width="1" opacity="0.45"/>
+<text x="68" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" fill="#00AFFF">WEB DEVELOPMENT</text>
+<text x="68" y="114" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" fill="#FFFFFF">Web Development</text>
+<text x="68" y="148" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#55B4FA">HTML · CSS · JavaScript</text>
+<rect x="420" y="30" width="360" height="150" rx="14" fill="#0B3556" opacity="0.5"/>
+<rect x="420" y="30" width="360" height="150" rx="14" fill="none" stroke="#00AFFF" stroke-width="1" opacity="0.45"/>
+<text x="448" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" fill="#00AFFF">TYPESCRIPT &amp; NEXT.JS</text>
+<text x="448" y="114" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">TypeScript &amp; Next.js</text>
+<text x="448" y="148" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#55B4FA">React · Prisma</text>
+<rect x="800" y="30" width="360" height="150" rx="14" fill="#0B3556" opacity="0.5"/>
+<rect x="800" y="30" width="360" height="150" rx="14" fill="none" stroke="#00AFFF" stroke-width="1" opacity="0.45"/>
+<text x="828" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" fill="#00AFFF">PYTHON &amp; AI</text>
+<text x="828" y="114" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" fill="#FFFFFF">Python &amp; AI</text>
+<text x="828" y="148" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#55B4FA">Gemini · Automation</text>
+<rect x="40" y="195" width="360" height="150" rx="14" fill="#0B3556" opacity="0.5"/>
+<rect x="40" y="195" width="360" height="150" rx="14" fill="none" stroke="#00AFFF" stroke-width="1" opacity="0.45"/>
+<text x="68" y="237" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" fill="#00AFFF">FIREBASE</text>
+<text x="68" y="279" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" fill="#FFFFFF">Firebase</text>
+<text x="68" y="313" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#55B4FA">Firestore · Auth · Hosting</text>
+<rect x="420" y="195" width="360" height="150" rx="14" fill="#0B3556" opacity="0.5"/>
+<rect x="420" y="195" width="360" height="150" rx="14" fill="none" stroke="#00AFFF" stroke-width="1" opacity="0.45"/>
+<text x="448" y="237" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" fill="#00AFFF">SHOPIFY &amp; E-COMMERCE</text>
+<text x="448" y="279" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">Shopify &amp; E-commerce</text>
+<text x="448" y="313" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#55B4FA">Stores · COD</text>
+<rect x="800" y="195" width="360" height="150" rx="14" fill="#0B3556" opacity="0.5"/>
+<rect x="800" y="195" width="360" height="150" rx="14" fill="none" stroke="#00AFFF" stroke-width="1" opacity="0.45"/>
+<text x="828" y="237" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" fill="#00AFFF">DESIGN</text>
+<text x="828" y="279" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" fill="#FFFFFF">Design</text>
+<text x="828" y="313" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#55B4FA">Figma · Canva · Branding</text>
+</svg>

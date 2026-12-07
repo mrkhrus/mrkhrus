@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="340" viewBox="0 0 1200 340">
+<rect x="16" y="16" width="1168" height="308" rx="16" fill="#020810"/>
+<rect x="16" y="16" width="1168" height="308" rx="16" fill="none" stroke="#0B3556" stroke-width="1.5"/>
+<rect x="16" y="16" width="1168" height="48" rx="16" fill="#0B3556" opacity="0.45"/>
+<circle cx="48" cy="40" r="7" fill="#FF5F57"/>
+<circle cx="72" cy="40" r="7" fill="#FEBC2E"/>
+<circle cx="96" cy="40" r="7" fill="#28C840"/>
+<text x="600" y="46" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#55B4FA">ali@portfolio: ~</text>
+<line x1="16" y1="64" x2="1184" y2="64" stroke="#0B3556" stroke-width="1.5"/>
+<text x="48" y="100" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#00AFFF">$ whoami</text>
+<text x="48" y="130" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#55B4FA">Ali Noor · Web Developer &amp; AI Automation, Multan</text>
+<text x="48" y="160" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#00AFFF">$ cat education.txt</text>
+<text x="48" y="190" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#55B4FA">BS Computer Science · University of Southern Punjab</text>
+<text x="48" y="220" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#00AFFF">$ ls ./projects</text>
+<text x="48" y="250" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#55B4FA">noah   learn-with-ali   pixeltap   vesproux   portfolio</text>
+<text x="48" y="280" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#00AFFF">$ cat focus.txt</text>
+<text x="48" y="310" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#55B4FA">Websites, brands and AI assistants that work.</text>
+</svg>
