@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Ali Noor — Web Developer & Entrepreneur from Multan, Pakistan. Founder of PixelTap and Learn With Ali, Co-Founder of Vesproux, building NOAH.">
+<img src="assets-v3/banner-v3.svg" width="100%" alt="Ali Noor — Web Developer & AI Automation from Multan, Pakistan. Founder of PixelTap and Learn With Ali, Co-Founder of Vesproux, building NOAH.">
 
 <p align="center">
   <a href="https://alinoordhuddi.me"><img src="https://img.shields.io/badge/Portfolio-alinoordhuddi.me-55B4FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ali Noor's portfolio"></a>
@@ -16,6 +16,8 @@
 
 I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student at the **University of Southern Punjab, Multan**, building real products for real people.
 
+<img src="assets-v3/about-terminal.svg" width="100%" alt="Terminal: Ali Noor, Web Developer & AI Automation from Multan. BS Computer Science, University of Southern Punjab. Projects: noah, learn-with-ali, pixeltap, vesproux, portfolio.">
+
 - 🎨 **Founder, [PixelTap](https://alinoordhuddi.me/pixeltap.html)** — printing, branding & web development studio, Multan
 - 🎓 **Founder, [Learn With Ali](https://learnwithali.tech)** — free HEC NSCT 2027 preparation for computing students (2,119 MCQs, mocks, Part B practice)
 - 👕 **Co-Founder, [Vesproux](https://vesproux.studio)** — clothing brand from Multan
@@ -25,13 +27,21 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 
 <img src="assets/section-projects.svg" width="100%" alt="Projects. What I have built — live products, brands and platforms.">
 
-| Project | What it is | Link |
-|---|---|---|
-| **NOAH** | Multi-user AI virtual assistant — per-user accounts, Gemini chat, tasks, memory, reminders, voice | [github.com/mrkhrus/noah](https://github.com/mrkhrus/noah) |
-| **Learn With Ali** | Free HEC NSCT 2027 prep hub — 2,119 exam-grade MCQs, 2-hour mocks, Part B practice | [learnwithali.tech](https://learnwithali.tech) |
-| **PixelTap** | Printing, branding & web studio — NFC/PVC cards, frames, stickers, websites | [alinoordhuddi.me/pixeltap.html](https://alinoordhuddi.me/pixeltap.html) |
-| **Vesproux** | Clothing brand — Shopify store, COD & nationwide shipping | [vesproux.studio](https://vesproux.studio) |
-| **Portfolio** | This portfolio itself — alinoordhuddi.me | [github.com/mrkhrus/alinoorportfolio](https://github.com/mrkhrus/alinoorportfolio) |
+<a href="https://github.com/mrkhrus/noah">
+  <img src="assets-v3/project-noah.svg" width="100%" alt="NOAH — Multi-user AI virtual assistant for desktop, mobile & browser extension. Per-user accounts, Gemini chat, tasks & reminders. Next.js, Prisma, Gemini AI.">
+</a>
+
+<a href="https://learnwithali.tech">
+  <img src="assets-v3/project-learnwithali.svg" width="100%" alt="Learn With Ali — Free HEC NSCT 2027 preparation. 2,119 exam-grade MCQs, 2-hour mocks, Part B practice. Firebase, Firestore, JavaScript.">
+</a>
+
+<a href="https://alinoordhuddi.me/pixeltap.html">
+  <img src="assets-v3/project-pixeltap.svg" width="100%" alt="PixelTap — Printing, branding & web development studio, Multan. NFC/PVC cards, frames & stickers, websites. HTML, CSS, JavaScript.">
+</a>
+
+<a href="https://vesproux.studio">
+  <img src="assets-v3/project-vesproux.svg" width="100%" alt="Vesproux — Clothing brand from Multan. Shopify store, cash on delivery, nationwide shipping. Shopify, E-commerce, Branding.">
+</a>
 
 <details>
 <summary><strong>View more projects & portfolios</strong></summary>
@@ -51,6 +61,8 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 
 **Core stack:** HTML · CSS · JavaScript · TypeScript · Python · Next.js · Firebase · Shopify
 
+<img src="assets-v3/skills-grid.svg" width="100%" alt="Technical Skills: Web Development, TypeScript & Next.js, Python & AI, Firebase, Shopify & E-commerce, Design.">
+
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
@@ -65,6 +77,8 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 </p>
 
 <img src="assets/section-experience.svg" width="100%" alt="Experience. Founder, builder and project supervisor.">
+
+<img src="assets-v3/experience-cards.svg" width="100%" alt="Experience: Founder PixelTap (Sep 2025–Present), Co-Founder Vesproux (Nov 2026–Present), Founder Learn With Ali (Dec 2026–Present), Project Supervisor IMS Lahore (Vehari, 5,600 meters installed).">
 
 <details open>
 <summary><strong>View my roles</strong></summary>
