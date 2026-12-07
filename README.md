@@ -51,8 +51,8 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 ## 📊 GitHub Stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=mrkhrus&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Ali Noor's GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrkhrus&layout=compact&theme=tokyonight&hide_border=true" alt="Ali Noor's top languages">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mrkhrus&theme=tokyonight" alt="Ali Noor's GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mrkhrus&theme=tokyonight" alt="Ali Noor's top languages">
 </p>
 
 ## 📫 Get in touch
