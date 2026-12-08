@@ -24,6 +24,7 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 - 🤖 **Building [NOAH](https://github.com/mrkhrus/noah)** — a real multi-user AI virtual assistant for desktop, mobile & browser extension (my final-year project)
 - 📡 **Member, NVIDIA 6G Developer Program** (since Dec 2026)
 - 🎓 Google AI Professional Certificate holder (17 certificates)
+- 🏅 **15 Credly badges** — MongoDB & Google AI, verified on [Credly](https://www.credly.com/users/ali-noor.5449b583)
 
 <img src="assets/section-projects.svg" width="100%" alt="Projects. What I have built — live products, brands and platforms.">
 
@@ -136,6 +137,36 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 | Affiliate Marketing | — |
 
 </details>
+
+## 🏅 Credly Badges
+
+15 verified badges — MongoDB & Google AI. Click any badge to verify it on Credly.
+
+<table>
+  <tr>
+    <td align="center"><a href="https://www.credly.com/badges/05548317-5bcc-4c0d-9f7f-f35b01693740"><img src="https://images.credly.com/images/234edfc5-0177-46e7-a61a-071f060af2f6/blob" width="110" alt="From Relational Model (SQL) to MongoDBs Document Model"></a><br><sub>From Relational Model (SQL) to MongoDBs Document Model</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/28f38654-1f76-4f3f-8888-af70d49dbd64"><img src="https://images.credly.com/images/592afcf7-1323-4dc4-af0d-0c3cad726e95/blob" width="110" alt="MongoDB Advanced Schema Design Patterns and Anti-patterns Skill Badge"></a><br><sub>MongoDB Advanced Schema Design Patterns and Anti-patterns Skill Badge</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/fece3e59-78a8-4ef7-8253-5e32c9e54d1c"><img src="https://images.credly.com/images/9aa3a2f5-20ad-4ba3-b7ac-dbc13f4db5db/blob" width="110" alt="MongoDB Schema Design Optimization Skill Badge"></a><br><sub>MongoDB Schema Design Optimization Skill Badge</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/7c2f8c32-fc4b-4729-a528-0d2e17a8dd68"><img src="https://images.credly.com/images/71a08fbf-178b-4342-9b17-a5239942846c/blob" width="110" alt="MongoDB Schema Design Patterns and Anti-patterns Skill Badge"></a><br><sub>MongoDB Schema Design Patterns and Anti-patterns Skill Badge</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/eb15fb5b-1814-4485-9f79-710e286e1c45"><img src="https://images.credly.com/images/d8f7a9d6-dad9-40cc-b389-a343d2d72a9e/blob" width="110" alt="CRUD Operations in MongoDB"></a><br><sub>CRUD Operations in MongoDB</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.credly.com/badges/9d769353-a7ca-486c-ab24-1e2df74a4208"><img src="https://images.credly.com/images/27213be6-415d-411f-a69a-0171ca2c89f5/blob" width="110" alt="MongoDB Indexing Design Fundamentals"></a><br><sub>MongoDB Indexing Design Fundamentals</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/6f7588c9-b689-49bd-9300-7450289d3ec9"><img src="https://images.credly.com/images/82d20026-f78d-471a-920f-d971704ac3b6/blob" width="110" alt="Google AI for App Deployment"></a><br><sub>Google AI for App Deployment</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/0542725a-651e-4310-8c24-ddbb0b63c417"><img src="https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob" width="110" alt="Google AI for App Building"></a><br><sub>Google AI for App Building</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/9de2bb99-cf8b-4062-afd2-2a64e540b30b"><img src="https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/blob" width="110" alt="Google AI for Brainstorming and Planning"></a><br><sub>Google AI for Brainstorming and Planning</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/5301d80b-0434-4b31-b526-91c759fc0f1b"><img src="https://images.credly.com/images/f0c5c16d-1480-4968-9259-50851d03f79a/blob" width="110" alt="Google AI for Content Creation"></a><br><sub>Google AI for Content Creation</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.credly.com/badges/97abb799-1ba6-40a9-9d0a-df15942904f1"><img src="https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob" width="110" alt="Google AI for Data Analysis"></a><br><sub>Google AI for Data Analysis</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/e30d1699-02a5-4d10-b24a-f6aa7a7f42af"><img src="https://images.credly.com/images/c065d009-d51b-40f8-8f9b-4b90cb4ece67/blob" width="110" alt="Google AI for Research and Insights"></a><br><sub>Google AI for Research and Insights</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/cbcc8d84-a187-4b10-b985-038eaf9cafc3"><img src="https://images.credly.com/images/791a77e5-1590-40bc-92a9-c69126fa4e4b/blob" width="110" alt="Google AI for Writing and Communicating"></a><br><sub>Google AI for Writing and Communicating</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/a279406f-6125-4316-8ff9-60b2da214e9e"><img src="https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob" width="110" alt="Google AI Professional Certificate"></a><br><sub>Google AI Professional Certificate</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/42a2d361-60e6-4700-97f8-d7c3733713d2"><img src="https://images.credly.com/images/36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64/blob" width="110" alt="Google AI Fundamentals"></a><br><sub>Google AI Fundamentals</sub></td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://www.credly.com/users/ali-noor.5449b583">View all 15 badges on Credly →</a></p>
 
 <img src="assets/section-contact.svg" width="100%" alt="Contact. Get in touch about websites, AI automation and branding.">
 
