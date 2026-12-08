@@ -24,7 +24,7 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 - 🤖 **Building [NOAH](https://github.com/mrkhrus/noah)** — a real multi-user AI virtual assistant for desktop, mobile & browser extension (my final-year project)
 - 📡 **Member, NVIDIA 6G Developer Program** (since Dec 2026)
 - 🎓 Google AI Professional Certificate holder (17 certificates)
-- 🏅 **15 Credly badges** — MongoDB & Google AI, verified on [Credly](https://www.credly.com/users/ali-noor.5449b583)
+- 🏅 **17 Credly badges** — MongoDB & Google AI, verified on [Credly](https://www.credly.com/users/ali-noor.5449b583)
 
 <img src="assets/section-projects.svg" width="100%" alt="Projects. What I have built — live products, brands and platforms.">
 
@@ -140,7 +140,7 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 
 ## 🏅 Credly Badges
 
-15 verified badges — MongoDB & Google AI. Click any badge to verify it on Credly.
+17 verified badges — MongoDB & Google AI. Click any badge to verify it on Credly.
 
 <table>
   <tr>
@@ -164,9 +164,13 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
     <td align="center"><a href="https://www.credly.com/badges/a279406f-6125-4316-8ff9-60b2da214e9e"><img src="https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob" width="110" alt="Google AI Professional Certificate"></a><br><sub>Google AI Professional Certificate</sub></td>
     <td align="center"><a href="https://www.credly.com/badges/42a2d361-60e6-4700-97f8-d7c3733713d2"><img src="https://images.credly.com/images/36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64/blob" width="110" alt="Google AI Fundamentals"></a><br><sub>Google AI Fundamentals</sub></td>
   </tr>
+  <tr>
+    <td align="center"><a href="https://www.credly.com/badges/a9076980-26bb-4d87-bba2-efa3b44facdf"><img src="https://images.credly.com/images/ca2735bc-3fbb-4536-839d-90d6047585d3/blob" width="110" alt="MongoDB Aggregation Fundamentals"></a><br><sub>MongoDB Aggregation Fundamentals</sub></td>
+    <td align="center"><a href="https://www.credly.com/badges/4990d897-3158-4e07-a0ae-4a0b46c85944"><img src="https://images.credly.com/images/c1636efe-f81c-4d6b-932b-8129d7fbc3c2/blob" width="110" alt="Optimizing MongoDB Performance with Tuning Tools"></a><br><sub>Optimizing MongoDB Performance with Tuning Tools</sub></td>
+  </tr>
 </table>
 
-<p align="center"><a href="https://www.credly.com/users/ali-noor.5449b583">View all 15 badges on Credly →</a></p>
+<p align="center"><a href="https://www.credly.com/users/ali-noor.5449b583">View all 17 badges on Credly →</a></p>
 
 <img src="assets/section-contact.svg" width="100%" alt="Contact. Get in touch about websites, AI automation and branding.">
 
