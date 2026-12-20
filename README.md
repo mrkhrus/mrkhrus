@@ -24,7 +24,7 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 - 🤖 **Building [NOAH](https://github.com/mrkhrus/noah)** — a real multi-user AI virtual assistant for desktop, mobile & browser extension (my final-year project)
 - 📡 **Member, NVIDIA 6G Developer Program** (since Dec 2026)
 - 🎓 Google AI Professional Certificate holder (17 certificates)
-- 🏅 **17 Credly badges** — MongoDB & Google AI, verified on [Credly](https://www.credly.com/users/ali-noor.5449b583)
+- 🏅 **20 Credly badges** — MongoDB & Google AI, verified on [Credly](https://www.credly.com/users/ali-noor.5449b583)
 
 <img src="assets/section-projects.svg" width="100%" alt="Projects. What I have built — live products, brands and platforms.">
 
@@ -140,7 +140,7 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 
 ## 🏅 Credly Badges
 
-17 verified badges — MongoDB & Google AI. Click any badge to verify it on Credly.
+20 verified badges — MongoDB & Google AI. Click any badge to verify it on Credly.
 
 <table>
   <tr>
@@ -167,10 +167,13 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
   <tr>
     <td align="center"><a href="https://www.credly.com/badges/a9076980-26bb-4d87-bba2-efa3b44facdf"><img src="https://images.credly.com/images/ca2735bc-3fbb-4536-839d-90d6047585d3/blob" width="110" alt="MongoDB Aggregation Fundamentals"></a><br><sub>MongoDB Aggregation Fundamentals</sub></td>
     <td align="center"><a href="https://www.credly.com/badges/4990d897-3158-4e07-a0ae-4a0b46c85944"><img src="https://images.credly.com/images/c1636efe-f81c-4d6b-932b-8129d7fbc3c2/blob" width="110" alt="Optimizing MongoDB Performance with Tuning Tools"></a><br><sub>Optimizing MongoDB Performance with Tuning Tools</sub></td>
+    <td align="center"><a href="https://www.credly.com/users/ali-noor.5449b583"><img src="https://images.credly.com/images/464ed8fc-5af5-48d5-8cfa-33b91f0c714d/blob" width="110" alt="Securing MongoDB Atlas: Authentication &amp; Authorization"></a><br><sub>Securing MongoDB Atlas: Authentication &amp; Authorization</sub></td>
+    <td align="center"><a href="https://www.credly.com/users/ali-noor.5449b583"><img src="https://images.credly.com/images/861a3b9b-15f9-4d43-aa11-0b381133df71/blob" width="110" alt="Securing MongoDB Atlas Networking"></a><br><sub>Securing MongoDB Atlas Networking</sub></td>
+    <td align="center"><a href="https://www.credly.com/users/ali-noor.5449b583"><img src="https://images.credly.com/images/92232b34-fd6a-45e8-8fff-76cab34d477f/blob" width="110" alt="MongoDB Encryption at Rest with BYOK"></a><br><sub>MongoDB Encryption at Rest with BYOK</sub></td>
   </tr>
 </table>
 
-<p align="center"><a href="https://www.credly.com/users/ali-noor.5449b583">View all 17 badges on Credly →</a></p>
+<p align="center"><a href="https://www.credly.com/users/ali-noor.5449b583">View all 20 badges on Credly →</a></p>
 
 <img src="assets/section-contact.svg" width="100%" alt="Contact. Get in touch about websites, AI automation and branding.">
 
