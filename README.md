@@ -50,11 +50,9 @@ I'm **Ali Noor** (also known as **Ali Noor Dhuddi**), a final-year BSCS student 
 | Project | What it is | Link |
 |---|---|---|
 | **Special Portfolio** | Full-stack creative developer & cyber specialist portfolio | [alinoordhuddi.me/special/](https://alinoordhuddi.me/special/) |
-| **Portfolio Version 2** | An earlier version of my portfolio | [mrkhrus.github.io/portfolio-version-2](https://mrkhrus.github.io/portfolio-version-2/) |
 | **Faizan's Portfolio** | Portfolio I built for Muhammad Faizan Iqbal, aspiring financial analyst | [mrkhrus.github.io/faizan-portfolio](https://mrkhrus.github.io/faizan-portfolio/) |
 | **flow-shorts** | Automated 9:16 YouTube Shorts generation with Google Flow | [github.com/mrkhrus/flow-shorts](https://github.com/mrkhrus/flow-shorts) |
 | **PixelTap Web App** | The PixelTap web app | [mrkhrus.github.io/pixeltap](https://mrkhrus.github.io/pixeltap/) |
-| **GitHub Pages Home** | My GitHub Pages home — everything I host on GitHub Pages | [mrkhrus.github.io](https://mrkhrus.github.io/) |
 
 </details>
 
