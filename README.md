@@ -1,5 +1,7 @@
 <img src="assets-v3/banner-v3.svg" width="100%" alt="Ali Noor — Web Developer & AI Automation from Multan, Pakistan. Founder of PixelTap and Learn With Ali, Co-Founder of Vesproux, building NOAH.">
 
+Author of Building Learn With Ali — https://amazon.com/author/alinoordhuddi
+
 <p align="center">
   <a href="https://alinoordhuddi.me"><img src="https://img.shields.io/badge/Portfolio-alinoordhuddi.me-55B4FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ali Noor's portfolio"></a>
   <a href="https://www.linkedin.com/in/ali-noor-dhuddi"><img src="https://img.shields.io/badge/LinkedIn-Ali_Noor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Ali Noor on LinkedIn"></a>
